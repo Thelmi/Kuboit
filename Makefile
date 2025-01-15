@@ -12,7 +12,7 @@ OBJ := $(SRC:.c=.o)
 
 
 CFLAGS = -Wall -Wextra -Werror -Iminilibx
-#CFLAGS =  -Iminilibx -g3 -fsanitize=address
+
 
 all: $(NAME)
 
